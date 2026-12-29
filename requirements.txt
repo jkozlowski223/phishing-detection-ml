@@ -1,0 +1,7 @@
+torch
+pandas
+numpy
+matplotlib
+tensorflow
+spacy
+scikit-learn
